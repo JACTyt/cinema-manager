@@ -1,8 +1,8 @@
 plugins {
-    id("java")
+    java
 }
 
-group = "studio.jact"
+group = "dmytromaistruk"
 version = "1.0-SNAPSHOT"
 
 repositories {
@@ -14,6 +14,6 @@ dependencies {
     testImplementation("org.junit.jupiter:junit-jupiter")
 }
 
-tasks.test {
+tasks.named<Test>("test") {
     useJUnitPlatform()
 }
